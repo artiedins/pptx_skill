@@ -1,0 +1,18 @@
+{
+  "name": "pptx-skill",
+  "version": "1.0.0",
+  "description": "One-stop-shop PowerPoint (.pptx) creation, theming, auditing, validation, and visual-QA toolkit for AI agents.",
+  "main": "scripts/js/deck_kit.js",
+  "scripts": {
+    "test": "python3 tests/test_skill.py"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0",
+    "sharp": "^0.33.5"
+  }
+}

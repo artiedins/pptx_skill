@@ -1,0 +1,30 @@
+# Python scratch / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node dependencies (install locally via npm install)
+node_modules/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credentials & local scratch
+.env
+*.tmp
+*.log
+tmp/
+out/
+
+# Local corporate template drop-in & generated artifacts
+official.pptx
+official.potx
+template.pptx
+template_profile.json
+template_plan.json
+template_assets/
+*_layout_preview.pptx

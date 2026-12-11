@@ -1,0 +1,192 @@
+{
+  "defaultPalette": "swissGraphite",
+  "highlight": "FF4400",
+  "selectionRationale": "Swiss Graphite pairs #FF4400 Signal Orange with crisp Obsidian Graphite (#14171C), Gallery White (#FFFFFF), and a high-contrast Prussian Navy (#1B365D) + Instrument Teal (#0D7A7E) + Signal Gold (#E2A832) + Steel Cerulean (#5C85B8) + Architectural Slate (#8792A0) 6-color cycle. It balances Braun/Swiss editorial restraint with strong multi-series chart separation, WCAG AA contrast on dark covers (5.20:1) and structural badges (12.12:1 / 5.12:1), and an unmistakable Focus Mode pairing (Navy baseline vs #FF4400 highlight).",
+  "palettes": {
+    "swissGraphite": {
+      "name": "Swiss Graphite",
+      "tagline": "Braun / Dieter Rams editorial precision (Default)",
+      "headFontFace": "Arial",
+      "bodyFontFace": "Arial",
+      "border": "DCE0E6",
+      "amber": "B45309",
+      "colors": {
+        "dk1": "14171C",
+        "lt1": "FFFFFF",
+        "dk2": "4B535E",
+        "lt2": "F4F5F7",
+        "accent1": "FF4400",
+        "accent2": "1B365D",
+        "accent3": "0D7A7E",
+        "accent4": "E2A832",
+        "accent5": "5C85B8",
+        "accent6": "8792A0",
+        "hlink": "1B365D",
+        "folHlink": "4B535E"
+      },
+      "colorCycle": [
+        "FF4400",
+        "1B365D",
+        "0D7A7E",
+        "E2A832",
+        "5C85B8",
+        "8792A0"
+      ],
+      "focusCycle": [
+        "1B365D",
+        "8792A0",
+        "0D7A7E",
+        "5C85B8",
+        "E2A832"
+      ]
+    },
+    "warmBauhaus": {
+      "name": "Warm Bauhaus",
+      "tagline": "Tactile alabaster & espresso editorial",
+      "headFontFace": "Cambria",
+      "bodyFontFace": "Arial",
+      "border": "E2DDD5",
+      "amber": "B5620A",
+      "colors": {
+        "dk1": "1C1917",
+        "lt1": "FFFFFF",
+        "dk2": "57534E",
+        "lt2": "F6F4EF",
+        "accent1": "FF4400",
+        "accent2": "1B4958",
+        "accent3": "356B5B",
+        "accent4": "E5AE3C",
+        "accent5": "6B8BA4",
+        "accent6": "968E84",
+        "hlink": "1B4958",
+        "folHlink": "57534E"
+      },
+      "colorCycle": [
+        "FF4400",
+        "1B4958",
+        "356B5B",
+        "E5AE3C",
+        "6B8BA4",
+        "968E84"
+      ],
+      "focusCycle": [
+        "1B4958",
+        "968E84",
+        "356B5B",
+        "6B8BA4",
+        "E5AE3C"
+      ]
+    },
+    "obsidianMonolith": {
+      "name": "Obsidian Monolith",
+      "tagline": "Architectural monochrome + razor #FF4400",
+      "headFontFace": "Arial",
+      "bodyFontFace": "Arial",
+      "border": "DCDFE4",
+      "amber": "B45309",
+      "colors": {
+        "dk1": "111215",
+        "lt1": "FFFFFF",
+        "dk2": "525660",
+        "lt2": "F3F4F6",
+        "accent1": "FF4400",
+        "accent2": "1F242D",
+        "accent3": "2E5C7A",
+        "accent4": "626B7A",
+        "accent5": "98A1B0",
+        "accent6": "C7CDD6",
+        "hlink": "2E5C7A",
+        "folHlink": "525660"
+      },
+      "colorCycle": [
+        "FF4400",
+        "1F242D",
+        "2E5C7A",
+        "626B7A",
+        "98A1B0",
+        "C7CDD6"
+      ],
+      "focusCycle": [
+        "1F242D",
+        "626B7A",
+        "2E5C7A",
+        "98A1B0",
+        "C7CDD6"
+      ]
+    },
+    "nordicTitanium": {
+      "name": "Nordic Titanium",
+      "tagline": "Scandinavian fjord slate & safety flare",
+      "headFontFace": "Calibri",
+      "bodyFontFace": "Calibri",
+      "border": "D5DEE4",
+      "amber": "B4630E",
+      "colors": {
+        "dk1": "131E26",
+        "lt1": "FFFFFF",
+        "dk2": "495B67",
+        "lt2": "F2F6F8",
+        "accent1": "FF4400",
+        "accent2": "134659",
+        "accent3": "2D7D9A",
+        "accent4": "E3AD3E",
+        "accent5": "4E7EA3",
+        "accent6": "8798A4",
+        "hlink": "134659",
+        "folHlink": "495B67"
+      },
+      "colorCycle": [
+        "FF4400",
+        "134659",
+        "2D7D9A",
+        "E3AD3E",
+        "4E7EA3",
+        "8798A4"
+      ],
+      "focusCycle": [
+        "134659",
+        "8798A4",
+        "2D7D9A",
+        "4E7EA3",
+        "E3AD3E"
+      ]
+    },
+    "cobaltTelemetry": {
+      "name": "Cobalt Telemetry",
+      "tagline": "Mission-control telemetry high contrast",
+      "headFontFace": "Arial",
+      "bodyFontFace": "Arial",
+      "border": "D4DCE6",
+      "amber": "B4630E",
+      "colors": {
+        "dk1": "0F172A",
+        "lt1": "FFFFFF",
+        "dk2": "475569",
+        "lt2": "F1F5F9",
+        "accent1": "FF4400",
+        "accent2": "1E3A8A",
+        "accent3": "0E7490",
+        "accent4": "EAB308",
+        "accent5": "60A5FA",
+        "accent6": "8290A3",
+        "hlink": "1E3A8A",
+        "folHlink": "475569"
+      },
+      "colorCycle": [
+        "FF4400",
+        "1E3A8A",
+        "0E7490",
+        "EAB308",
+        "60A5FA",
+        "8290A3"
+      ],
+      "focusCycle": [
+        "1E3A8A",
+        "8290A3",
+        "0E7490",
+        "60A5FA",
+        "EAB308"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+lxml>=5.0
+Pillow>=10.0
+defusedxml>=0.7.1
+python-pptx>=1.0.0
